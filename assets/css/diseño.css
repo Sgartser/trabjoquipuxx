@@ -1,0 +1,91 @@
+body {
+  background-color: #d7f9e3;
+  color: #2f3e46;
+}
+
+.navbar.gradient {
+ background: linear-gradient(90deg, #11998e, #38ef7d) !important;
+}
+
+.navbar .nav-link:hover {
+  color: #025d06 !important; 
+}
+
+.btn-outline-primary {
+  border-color:  #208949;
+  color: #118f41;
+  
+}
+
+.btn-outline-primary:hover {
+  background-color: #d9ffe8;
+  color:  #fff;
+}
+
+.badge.bg-primary {
+background-color:  #208949 !important; 
+}
+
+.col-md-6 {
+  color: #208949;
+}
+
+.col-6 {
+    color: #208949;
+}
+
+p {
+    font-size:2ch;
+}
+
+.contact-info .icon {
+  color: #208949;
+  font-size: 1.5rem; 
+}
+
+.contact-info .icon.ion-person {
+  color: #208949; 
+}
+
+.contact-info .icon.ion-ios-telephone {
+  color: #208949; 
+}
+
+.contact-info .icon.ion-at {
+  color: #208949; 
+}
+
+.col-9 {
+    color: #041008; 
+    letter-spacing: 0.13em
+}
+
+.heading {
+    color:#208949;
+}
+
+
+/*sep*/
+
+.card {
+  height: 400px; 
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img-top {
+  height: 200px;          
+  object-fit: contain;    
+  background-color: #fff; 
+}
+
+
+.card-body {
+  flex: 1;
+  overflow: hidden; 
+}
+
+
+
+
+
